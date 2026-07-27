@@ -42,5 +42,6 @@ export const Colors = {
     primary: palette.teal700,
     action: palette.blue700,
     actionText: palette.white,
+    border: palette.neutral700,
   },
 } as const;

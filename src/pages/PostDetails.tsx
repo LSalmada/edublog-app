@@ -28,7 +28,9 @@ export function PostDetails({ navigation, route }: PostDetailsProps) {
         <Pressable accessibilityRole="button" onPress={() => navigation.goBack()} style={({ pressed }) => [styles.backButton, pressed && styles.pressed]}>
           <Text style={styles.backText}>←  Voltar</Text>
         </Pressable>
-        <Text style={styles.brand}>Edublog</Text>
+        <Pressable accessibilityLabel="Ir para a página inicial" accessibilityRole="button" onPress={() => navigation.popToTop()} style={({ pressed }) => [styles.brandButton, pressed && styles.pressed]}>
+          <Text style={styles.brand}>Edublog</Text>
+        </Pressable>
       </View>
 
       {loading ? (
@@ -69,6 +71,7 @@ const styles = StyleSheet.create({
   backButton: { paddingVertical: 8 },
   backText: { color: Colors.app.heading, fontSize: 14, fontWeight: '700' },
   brand: { color: Colors.app.heading, fontSize: 18, fontWeight: '800' },
+  brandButton: { paddingVertical: 4 },
   content: { paddingBottom: 48, paddingHorizontal: 24, paddingTop: 24 },
   author: { color: Colors.app.primary, fontSize: 14, fontWeight: '800' },
   title: { color: Colors.app.heading, fontSize: 32, fontWeight: '800', letterSpacing: -1.1, lineHeight: 39, marginTop: 12 },

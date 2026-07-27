@@ -10,7 +10,12 @@ export async function api<T>(path: string, options?: RequestInit): Promise<T> {
   });
 
   if (!response.ok) {
-    throw new Error('Não foi possível carregar as publicações.');
+    const error = await response.json().catch(() => null) as { error?: string; message?: string } | null;
+    throw new Error(error?.message ?? error?.error ?? 'Não foi possível concluir esta solicitação.');
+  }
+
+  if (response.status === 204) {
+    return undefined as T;
   }
 
   return response.json() as Promise<T>;
