@@ -1,0 +1,46 @@
+const palette = {
+  black: '#000000',
+  white: '#FFFFFF',
+  neutral50: '#FAFAFA',
+  neutral100: '#F0F0F3',
+  neutral200: '#E0E1E6',
+  neutral400: '#A1A1A1',
+  neutral500: '#84919E',
+  neutral600: '#71807D',
+  neutral700: '#60646C',
+  neutral800: '#6D7775',
+  neutral900: '#212225',
+  neutral950: '#171717',
+  forest900: '#263F3C',
+  teal700: '#1B746E',
+  blue700: '#193CB8',
+} as const;
+
+export const Colors = {
+  light: {
+    text: palette.black,
+    background: palette.white,
+    backgroundElement: palette.neutral100,
+    backgroundSelected: palette.neutral200,
+    textSecondary: palette.neutral700,
+  },
+  dark: {
+    text: palette.white,
+    background: palette.black,
+    backgroundElement: palette.neutral900,
+    backgroundSelected: '#2E3135',
+    textSecondary: '#B0B4BA',
+  },
+  app: {
+    background: palette.black,
+    surface: palette.neutral950,
+    heading: palette.neutral50,
+    body: palette.neutral500,
+    author: palette.neutral400,
+    subtle: palette.neutral800,
+    emptyHeading: palette.forest900,
+    primary: palette.teal700,
+    action: palette.blue700,
+    actionText: palette.white,
+  },
+} as const;

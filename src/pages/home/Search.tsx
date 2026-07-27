@@ -1,5 +1,6 @@
 import { StyleSheet, Text, TextInput, View } from 'react-native';
 
+import { Colors } from '@/constants/colors';
 type SearchProps = {
   onChange: (value: string) => void;
   value: string;
@@ -15,7 +16,7 @@ export function Search({ onChange, value }: SearchProps) {
         clearButtonMode="while-editing"
         onChangeText={onChange}
         placeholder="Buscar publicações"
-        placeholderTextColor="#84919e"
+        placeholderTextColor={Colors.app.body}
         style={styles.input}
         value={value}
       />
@@ -26,15 +27,13 @@ export function Search({ onChange, value }: SearchProps) {
 const styles = StyleSheet.create({
   container: {
     alignItems: 'center',
-    backgroundColor: '#ffffff',
-    borderColor: '#e0e5e1',
-    borderRadius: 14,
+    backgroundColor: Colors.app.surface,
     borderWidth: 1,
     flexDirection: 'row',
     marginHorizontal: 24,
     marginTop: 24,
     paddingHorizontal: 14,
   },
-  icon: { color: '#52615f', fontSize: 24, marginRight: 8, transform: [{ rotate: '-20deg' }] },
-  input: { color: '#183d3a', flex: 1, fontSize: 16, height: 52 },
+  icon: { color: Colors.app.body, fontSize: 24, marginRight: 8 },
+  input: { color: Colors.app.body, flex: 1, fontSize: 16, height: 52 },
 });
