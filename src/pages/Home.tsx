@@ -24,7 +24,7 @@ export function Home() {
           <Text style={styles.brand}>Edublog</Text>
         </Pressable>
         <Pressable accessibilityRole="button" onPress={() => navigation.navigate(session ? 'TeacherPostManagement' : 'TeacherLogin')} style={({ pressed }) => [styles.teacherButton, pressed && styles.pressed]}>
-          <Text style={styles.teacherButtonText}>{session ? 'Gerenciar posts' : 'Login'}</Text>
+          <Text style={styles.teacherButtonText}>{session ? 'Admin' : 'Login'}</Text>
         </Pressable>
       </View>
 
