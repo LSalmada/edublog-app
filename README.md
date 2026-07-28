@@ -35,8 +35,34 @@ O app consome a API do Edublog para disponibilizar artigos ao público e uma
 
 ---
 
-## Capturas de tela
-<img width="512" height="1142" alt="Screenshot_1785250475" src="https://github.com/user-attachments/assets/60fc6012-e1ec-49e1-8392-d9bbab29befd" />
+## 📱 Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6bd54e3e-09da-4b59-af84-e880c6c02472" width="280" alt="Home"/>
+      <br />
+      <strong>Home</strong>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/6f6c4a18-1a6d-486b-9ca5-db8f66ffd2e5" width="280" alt="Post Details"/>
+      <br />
+      <strong>Gerenciamento de posts</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/3a0f3811-00e4-4ed5-97fe-db99a6f06bfe" width="280" alt="Profile"/>
+      <br />
+      <strong>Gerenciamento de professores</strong>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/23e529cd-402a-4ecd-a86c-fb292aac7590" width="280" alt="Create Post"/>
+      <br />
+      <strong>Gerenciamento de alunos</strong>
+    </td>
+  </tr>
+</table>
 
 
 ## Tecnologias utilizadas
