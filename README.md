@@ -9,6 +9,10 @@ O app consome a API do Edublog para disponibilizar artigos ao público e uma
 
 ---
 
+## Link para o repositório
+
+https://github.com/LSalmada/edublog-api
+
 ## Funcionalidades
 
 ### Usuários públicos
@@ -174,17 +178,17 @@ instância do back-end, altere a constante `API_URL` nesse arquivo.
 
 ## Telas e navegação
 
-| Tela | Acesso | Descrição |
-| --- | --- | --- |
-| Início | Público | Lista e busca de posts |
-| Detalhes do post | Público | Leitura do artigo completo |
-| Login | Público | Autenticação de docentes |
+| Tela                   | Acesso  | Descrição                           |
+| ---------------------- | ------- | ----------------------------------- |
+| Início                 | Público | Lista e busca de posts              |
+| Detalhes do post       | Público | Leitura do artigo completo          |
+| Login                  | Público | Autenticação de docentes            |
 | Gerenciamento de posts | Privado | Criação, edição e exclusão de posts |
-| Editor de post | Privado | Formulário de criação e edição |
-| Professores | Privado | Gerenciamento de docentes |
-| Editor de professor | Privado | Cadastro e edição de docentes |
-| Alunos | Privado | Gerenciamento de estudantes |
-| Editor de aluno | Privado | Cadastro e edição de estudantes |
+| Editor de post         | Privado | Formulário de criação e edição      |
+| Professores            | Privado | Gerenciamento de docentes           |
+| Editor de professor    | Privado | Cadastro e edição de docentes       |
+| Alunos                 | Privado | Gerenciamento de estudantes         |
+| Editor de aluno        | Privado | Cadastro e edição de estudantes     |
 
 ---
 
