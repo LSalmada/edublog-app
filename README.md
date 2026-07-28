@@ -36,7 +36,7 @@ O app consome a API do Edublog para disponibilizar artigos ao público e uma
 ---
 
 ## Capturas de tela
-<img width="1280" height="2856" alt="Screenshot_1785250475" src="https://github.com/user-attachments/assets/60fc6012-e1ec-49e1-8392-d9bbab29befd" />
+<img width="512" height="1142" alt="Screenshot_1785250475" src="https://github.com/user-attachments/assets/60fc6012-e1ec-49e1-8392-d9bbab29befd" />
 
 
 ## Tecnologias utilizadas
